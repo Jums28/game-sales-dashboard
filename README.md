@@ -2,6 +2,8 @@
 
 Dashboard interativo criado no **Looker Studio (Data Studio)** para analisar as vendas dos **101 jogos mais vendidos da história**, em milhões de unidades.
 
+🔗 **[Ver o dashboard interativo no Looker Studio](https://datastudio.google.com/reporting/2f68e63b-f27e-47b4-9993-f821e482be4c)**
+
 ![Game Sales Dashboard](dashboard.png)
 
 ## 🎯 Objetivo
@@ -11,6 +13,10 @@ Responder, de forma visual e rápida, a perguntas de negócio sobre o mercado de
 - Em quais regiões os jogos mais vendidos fazem mais sucesso?
 - Quais plataformas concentram as vendas?
 - Quais gêneros e publishers dominam o ranking?
+
+## 🗂️ Dados
+
+Base com os 101 jogos mais vendidos (1982 a 2015), com plataforma, ano, gênero, publisher e vendas por região. Para o gráfico por região, a base foi reorganizada em formato longo (uma linha por jogo e região, com as colunas `Region` e `Sales`).
 
 ## 📊 O que o dashboard mostra
 
